@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JK GRAPHICS | Visual Stories. Bold Brands.</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Fixed Font Awesome Link for Social Icons -->
+    <link rel="stylesheet" href="https://cloudflare.com">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="logo">JK<span>GRAPHICS</span></div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#quoteModal" class="nav-btn">Hire Me</a></li>
+        </ul>
+    </nav>
+
+    <!-- Animated Welcome Section -->
+    <header id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <span class="badge">Elevating Brands Since 2020</span>
+            <h1 class="reveal-text">Visual Stories. <span class="highlight">Bold Brands.</span></h1>
+            <p class="fade-in">High-impact Church Flyers, Logos, and Digital Branding.</p>
+            <div class="hero-btns fade-in">
+                <a href="#services" class="btn">View Services</a>
+                <a href="https://wa.me" class="btn-outline">WhatsApp Me</a>
+            </div>
+        </div>
+        <div class="scroll-indicator"></div>
+    </header>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title">Creative Services</h2>
+            <div class="services-grid">
+                <div class="service-box" data-service="Church Flyer">
+                    <img src="https://unsplash.com" alt="Church Flyer">
+                    <h3>Church Flyers</h3>
+                </div>
+                <div class="service-box" data-service="Logo Design">
+                    <img src="https://unsplash.com" alt="Logos">
+                    <h3>Logo Design</h3>
+                </div>
+                <div class="service-box" data-service="Music Cover">
+                    <img src="https://unsplash.com" alt="Music Cover">
+                    <h3>Music Covers</h3>
+                </div>
+                <div class="service-box" data-service="Poster/Banner">
+                    <img src="https://unsplash.com" alt="Posters">
+                    <h3>Posters & Banners</h3>
+                </div>
+                <div class="service-box" data-service="Birthday Flyer">
+                    <img src="https://unsplash.com" alt="Birthday">
+                    <h3>Birthday Flyers</h3>
+                </div>
+                <div class="service-box" data-service="Business Card">
+                    <img src="https://unsplash.com" alt="Business Cards">
+                    <h3>Business Cards</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quote Modal (Pop-up) -->
+    <div id="quoteModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h2>Request a Quote</h2>
+            <p>Project: <span id="serviceLabel" class="highlight">Design</span></p>
+            <!-- Form configured for jnyirongo544@gmail.com -->
+            <form action="https://formspree.io" method="POST" class="contact-form">
+                <input type="hidden" name="Service_Type" id="hiddenServiceInput">
+                <input type="text" name="name" placeholder="Your Name" required>
+                <input type="email" name="email" placeholder="Your Email" required>
+                <textarea name="message" placeholder="Describe your colors, style, and text..." required></textarea>
+                <button type="submit" class="btn">Send Request</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container footer-content">
+            <div class="footer-logo">
+                <div class="logo">JK<span>GRAPHICS</span></div>
+                <p>Turning imagination into high-impact digital reality.</p>
+            </div>
+            <div class="footer-socials">
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-behance"></i></a>
+                    <a href="https://wa.me"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; <span id="year"></span> JK GRAPHICS. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
